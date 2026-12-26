@@ -1,0 +1,2365 @@
+{
+ "schema": "guideherd-public-status/1",
+ "generatedAt": "2026-12-26T18:07:47.000Z",
+ "staleAfterMinutes": 240,
+ "overall": "operational",
+ "components": {
+  "api": "operational",
+  "webApplication": "operational",
+  "coreCapabilities": "operational"
+ },
+ "history": [
+  {
+   "at": "2026-12-20T07:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T08:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T08:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T09:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T09:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T10:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T10:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T11:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T11:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T11:58:17.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T12:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T12:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T13:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T13:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T14:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T14:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T15:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T15:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T16:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T16:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T17:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T17:10:04.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T17:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T18:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T18:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T19:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T19:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T20:07:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T20:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T20:41:04.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T21:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T21:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T22:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T22:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T23:07:56.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-20T23:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T00:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T00:20:09.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T00:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T01:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T02:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T02:24:05.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T02:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T03:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T03:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T04:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T04:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T05:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T05:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T06:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T06:09:36.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T06:37:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T07:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T07:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T08:07:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T08:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T09:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T09:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T10:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T10:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T11:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T11:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T12:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T12:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T13:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T13:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T14:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T14:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T15:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T15:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T16:02:39.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T16:07:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T16:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T17:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T17:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T18:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T18:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T19:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T19:37:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T20:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T20:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T21:07:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T21:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T22:07:55.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T22:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T22:55:57.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T23:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-21T23:37:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T00:07:55.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T00:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T01:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T01:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T02:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T02:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T03:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T03:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T03:48:15.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T04:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T04:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T05:07:58.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T05:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T06:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T06:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T07:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T07:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T08:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T08:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T09:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T09:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T10:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T10:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T11:07:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T11:20:09.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T11:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T12:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T12:38:16.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T13:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "degraded",
+   "overall": "degraded"
+  },
+  {
+   "at": "2026-12-22T13:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T14:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T14:37:55.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T15:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T15:37:45.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T16:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T16:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T17:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T17:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T18:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T18:12:07.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T18:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T19:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T19:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T20:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T20:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T21:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T21:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T22:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T22:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T23:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T23:29:12.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-22T23:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T00:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T00:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T01:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T01:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T02:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T02:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T03:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T03:34:31.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T03:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T04:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T04:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T05:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T05:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T06:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T06:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T07:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T07:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T08:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T08:37:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T09:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T09:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T10:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T10:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T10:48:09.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T11:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T11:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T12:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T12:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T13:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T13:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T14:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T14:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T15:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T15:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T16:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T16:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T17:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T17:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T17:49:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T18:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T18:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T19:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T19:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T20:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T20:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T21:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T21:37:55.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T22:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T22:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T22:48:11.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T23:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-23T23:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T00:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T00:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T01:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T01:37:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T02:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T02:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T03:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T03:08:16.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T03:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T04:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T04:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T05:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T05:37:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T06:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T06:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T07:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T07:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T08:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T08:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T09:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T09:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T10:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T10:37:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T10:51:09.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T11:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T11:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T12:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T12:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T13:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T13:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T14:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T14:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T15:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T15:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T16:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T16:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T17:07:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T17:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T17:38:18.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T18:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T18:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T19:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T19:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T20:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T20:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T21:07:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T21:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T22:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T22:37:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T22:43:54.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T23:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-24T23:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T00:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T00:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T01:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T01:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T02:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T02:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T02:58:30.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T03:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T03:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T04:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T04:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T05:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T05:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T06:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T06:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T07:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T07:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T08:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T08:38:07.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T09:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T09:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T10:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T10:12:41.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T10:37:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T11:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T11:38:12.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T12:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T12:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T13:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T13:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T14:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T14:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T15:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T15:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T16:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T16:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T17:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T17:21:09.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T17:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T18:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T18:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T19:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T19:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T20:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T20:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T21:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T21:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T22:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T22:08:16.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T22:37:45.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T23:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-25T23:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T00:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T00:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T01:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T01:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T02:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T02:34:53.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T02:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T03:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T03:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T04:07:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T04:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T05:07:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T05:37:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T06:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T06:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T07:07:56.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T07:37:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T08:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T08:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T08:59:08.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T09:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T09:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T10:07:45.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T10:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T11:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T11:37:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T12:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T12:37:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T13:07:52.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T13:39:22.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T14:07:49.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T14:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T15:07:50.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T15:37:48.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T15:38:18.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T16:07:57.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T16:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T17:07:51.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T17:37:46.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  },
+  {
+   "at": "2026-12-26T18:07:47.000Z",
+   "api": "operational",
+   "webApplication": "operational",
+   "coreCapabilities": "operational",
+   "overall": "operational"
+  }
+ ]
+}
